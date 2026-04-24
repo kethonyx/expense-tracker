@@ -1,0 +1,13 @@
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/ExpenseTrackerApplication.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/config/WebConfig.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/controller/ExpenseTrackerController.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/dto/CategoryResponse.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/dto/SummaryResponse.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/dto/TransactionRequest.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/dto/TransactionResponse.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/entity/Category.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/entity/Transaction.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/enums/TransactionType.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/repository/CategoryRepository.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/repository/TransactionRepository.java
+/Users/dimashsailau/Desktop/pet-projects/expense-tracker/src/main/java/com/dimash/expensetracker/service/ExpenseTrackerService.java
